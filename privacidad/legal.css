@@ -1,0 +1,113 @@
+/* Estilos específicos para documentos legales.
+   Reutiliza los tokens de ../styles.css (colores, tipografía, .wrap, .card, etc). */
+
+.legal-hero {
+  padding: 3.5rem 0 1rem;
+}
+
+.legal-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 1.6rem;
+}
+.legal-back:hover { color: var(--accent); }
+
+.legal-doc {
+  padding: 0 0 5rem;
+}
+
+.legal-meta {
+  color: var(--text-faint);
+  font-size: 0.85rem;
+  margin: 0 0 2.2rem;
+}
+
+.legal-doc h2 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--accent);
+  margin: 2.4rem 0 0.8rem;
+}
+.legal-doc h2:first-of-type { margin-top: 0.5rem; }
+
+.legal-doc p,
+.legal-doc ul {
+  max-width: 66ch;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.legal-doc ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+.legal-doc li { margin-bottom: 0.4rem; }
+.legal-doc li:last-child { margin-bottom: 0; }
+.legal-doc strong { color: var(--text); font-weight: 600; }
+.legal-doc a { color: var(--accent); }
+
+.callout {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.3rem 1.5rem;
+  margin: 1rem 0 1.5rem;
+  max-width: 66ch;
+}
+.callout ul { margin-bottom: 0; }
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.3rem;
+  margin-top: 0.4rem;
+  width: fit-content;
+  max-width: 100%;
+}
+.contact-card svg { color: var(--accent); flex-shrink: 0; }
+.contact-card a { font-weight: 600; word-break: break-all; }
+
+/* Listado de políticas */
+.policy-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(1, 1fr);
+}
+@media (min-width: 640px) {
+  .policy-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.policy-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.policy-card .badge {
+  margin-top: 0.9rem;
+}
+
+.policy-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.2rem;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
